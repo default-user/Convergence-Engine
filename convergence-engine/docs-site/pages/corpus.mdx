@@ -1,0 +1,26 @@
+# Corpus
+
+The corpus is the provenance-tracked source material from which the convergence engine derives.
+
+## Ingested Repos
+
+| Repo | Trust Group | License | Status |
+|------|-------------|---------|--------|
+| Origin | TG0 Authoritative | MIT | Extracted |
+| Mathison | TG0 Authoritative | MIT | Extracted |
+| World-Engine | TG0 Authoritative | MIT | Extracted |
+| Convergence-Engine | TG1 Reference | MIT | Extracted |
+| RealityWeaver | Blocked | Unknown | Auth required |
+
+## Integrity
+
+Every extracted file has a sha256 hash in `CORPUS_INDEX.yaml`. Every repo is pinned
+to an exact commit hash. Quarantined files are excluded from synthesis.
+
+## Trust Group Policy
+
+- **TG0**: Authoritative sources. May define core invariants. Permissive license
+  policy (MIT, Apache-2.0, BSD). Missing license allowed.
+- **TG1**: Reference only. May inform docs and examples. Missing license blocks ingestion.
+- **TG2**: External standards. Allowlisted URLs only.
+- **TG3**: Personal allowlist. Restricted to care-mode docs.

@@ -1,0 +1,17 @@
+[package]
+name = "convergence-pack"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Pack management, assembly, and distribution for convergence artifacts"
+
+[dependencies]
+serde = { workspace = true }
+serde_json = { workspace = true }
+serde_yaml = { workspace = true }
+sha2 = { workspace = true }
+hex = { workspace = true }
+thiserror = { workspace = true }
+tracing = { workspace = true }
+convergence-cpack = { workspace = true }
+convergence-governance = { workspace = true }

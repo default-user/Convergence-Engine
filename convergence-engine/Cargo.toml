@@ -1,0 +1,40 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/corpus",
+    "crates/cpack",
+    "crates/governance",
+    "crates/pipeline",
+    "crates/model_bus",
+    "crates/denotum_core",
+    "crates/pack",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+repository = "https://github.com/default-user/Convergence-Engine"
+
+[workspace.dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+serde_yaml = "0.9"
+sha2 = "0.10"
+hex = "0.4"
+thiserror = "2"
+tracing = "0.1"
+anyhow = "1"
+chrono = { version = "0.4", features = ["serde"] }
+uuid = { version = "1", features = ["v4", "serde"] }
+walkdir = "2"
+glob = "0.3"
+regex = "1"
+
+convergence-corpus = { path = "crates/corpus", version = "0.1.0" }
+convergence-cpack = { path = "crates/cpack", version = "0.1.0" }
+convergence-governance = { path = "crates/governance", version = "0.1.0" }
+convergence-pipeline = { path = "crates/pipeline", version = "0.1.0" }
+convergence-model-bus = { path = "crates/model_bus", version = "0.1.0" }
+convergence-denotum-core = { path = "crates/denotum_core", version = "0.1.0" }
+convergence-pack = { path = "crates/pack", version = "0.1.0" }

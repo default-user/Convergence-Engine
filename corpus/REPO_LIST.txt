@@ -1,0 +1,16 @@
+# Corpus Repository List
+# Generated: 2026-02-11
+# Format: owner/name | visibility | default_branch | commit_hash
+#
+# Trust Group Assignments:
+#   TG0_SELF_AUTHORITATIVE: Origin, Mathison, World-Engine
+#   TG1_SELF_REFERENCE: Convergence-Engine
+#   BLOCKED: RealityWeaver (repository not authorized - requires GitHub connector)
+
+default-user/Origin | public | main | 1b4e5cf1057c826693741dcf5ca0693cc84f47c9
+default-user/Mathison | public | master | 624dd9e54aac34520e1d155b01848de4a05990e2
+default-user/World-Engine | public | main | 404818eee2356da5ca919e885092eef9c466abe7
+default-user/Convergence-Engine | public | main | 1600474fb43613b911be8efc22ae78b6ebb69d58
+
+# BLOCKED REPOS:
+# default-user/RealityWeaver | unknown | unknown | BLOCKED - repository not authorized via proxy, direct HTTPS requires auth

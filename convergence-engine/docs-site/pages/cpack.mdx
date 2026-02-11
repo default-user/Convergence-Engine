@@ -1,0 +1,36 @@
+# CPACK-MACRO/1.0
+
+A CPACK (Convergence Pack) is a structured configuration unit encoding rules,
+scope, and routing for the convergence engine.
+
+## Format
+
+Every CPACK file begins with:
+
+```
+CPACK-MACRO/1.0
+```
+
+Followed by YAML with `meta`, `core`, `rules`, and `integrity` blocks.
+
+## Layers
+
+| Layer | Priority | Purpose |
+|-------|----------|---------|
+| general | 10 | Base rules and lexicon |
+| style | 30 | Formatting and presentation |
+| project | 50 | Project-specific config |
+| task | 90 | Task-specific overrides |
+
+## Validation
+
+Invalid layer, missing magic string, or malformed YAML all cause **fail-closed** rejection.
+
+## Embedded Packs
+
+The workspace ships with four embedded CPACKs:
+
+- `packs/cpack/general/00_general.cpack` - Core rules and lexicon
+- `packs/cpack/style/20_style.cpack` - Style rules
+- `packs/cpack/project/10_project.cpack` - Module registry and routing
+- `packs/cpack/task/90_task.cpack` - Build procedure

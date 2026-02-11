@@ -1,0 +1,31 @@
+CPACK-MACRO/1.0
+meta:
+  id: CPACK_PROJECT_10
+  layer: project
+  priority: 50
+  audience: public
+core:
+  scope:
+    includes:
+      - "Module registry, specs, tests, packs, repo layout"
+  pointers:
+    chunk_index:
+      - id: CHUNK_ARCH_OVERVIEW
+        hint: "Architecture overview and planes"
+      - id: CHUNK_MODULE_REGISTRY
+        hint: "Module list and contracts"
+      - id: CHUNK_CPACK_SPEC
+        hint: "CPACK-MACRO/1.0 requirements"
+  routing:
+    - when: "architecture_overview"
+      use_chunks: ["CHUNK_ARCH_OVERVIEW"]
+    - when: "module_registry"
+      use_chunks: ["CHUNK_MODULE_REGISTRY"]
+    - when: "cpack_spec"
+      use_chunks: ["CHUNK_CPACK_SPEC"]
+rules:
+  do:
+    - "Every module must have purpose, inputs, outputs, invariants, failure modes, tests, pack outputs"
+    - "No em dash... use ellipsis"
+integrity:
+  expiry: "none"

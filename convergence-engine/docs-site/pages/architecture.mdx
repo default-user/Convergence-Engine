@@ -1,0 +1,41 @@
+# Architecture
+
+The convergence engine operates across three planes: **Corpus**, **Governance**, and **Synthesis**.
+
+## Corpus Plane
+
+Manages ingested source material with full provenance tracking. Every file is hashed
+(sha256), every repo is commit-pinned, and every source is assigned to a trust group.
+
+**Crate:** `convergence-corpus`
+
+## Governance Plane
+
+Enforces authority through trust groups and policy evaluation. All decisions flow
+through fail-closed checks with stop-wins supremacy.
+
+**Crates:** `convergence-governance`, `convergence-model-bus`
+
+### Trust Groups
+
+| Group | Level | Authority |
+|-------|-------|-----------|
+| TG0 | Authoritative | May define core invariants and governance |
+| TG1 | Reference only | May inform docs and examples |
+| TG2 | Reference only | External standards, allowlisted URLs |
+| TG3 | Restricted | Personal data from allowlist only |
+
+## Synthesis Plane
+
+Produces outputs from corpus material through governed pipeline stages. CPACKs
+configure the synthesis process with layer-priority resolution.
+
+**Crates:** `convergence-cpack`, `convergence-pipeline`, `convergence-pack`
+
+## Core Invariants
+
+1. **Fail-closed**: no permission means DENY
+2. **Stop-wins**: user revocation is supreme
+3. **Anti-hive**: no cross-boundary leakage
+4. **Deterministic**: reproducible outputs
+5. **No invention**: claims require corpus citations

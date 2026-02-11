@@ -1,0 +1,19 @@
+# Rust build artifacts
+convergence-engine/target/
+
+# Node.js
+convergence-engine/docs-site/node_modules/
+convergence-engine/docs-site/.next/
+convergence-engine/docs-site/out/
+
+# Corpus clones (too large for git, re-cloneable)
+corpus/_clones/
+
+# Corpus extracted files (derived from clones)
+corpus/_extracted/
+
+# Quarantine directory
+corpus/_quarantine/
+
+# Personal allowlist
+corpus/_allow_personal/

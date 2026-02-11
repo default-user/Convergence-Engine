@@ -1,0 +1,24 @@
+CPACK-MACRO/1.0
+meta:
+  id: CPACK_TASK_90
+  layer: task
+  priority: 90
+  audience: public
+core:
+  scope:
+    includes:
+      - "Generate Rust workspace, docs, tests, specs"
+rules:
+  do:
+    - "Implement module skeletons with minimal viable code"
+    - "Write docs in MD, use MDX where appropriate"
+    - "Create conformance tests that prove invariants"
+procedure:
+  - step: plan
+    action: "Lay out repo tree, then implement crates, then docs, then tests"
+  - step: validate
+    action: "cargo fmt, cargo clippy, cargo test, docs build"
+  - step: emit
+    action: "Completion checklist"
+integrity:
+  expiry: "none"

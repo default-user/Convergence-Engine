@@ -1,0 +1,38 @@
+# Module Registry
+
+Every module follows a contract: purpose, inputs, outputs, invariants, failure modes, tests.
+
+## convergence-denotum-core
+
+Semantic primitives and data structures. A denotum is a unit of meaning... a semantic
+atom with identity, definition, and provenance.
+
+## convergence-cpack
+
+CPACK-MACRO/1.0 parser and validator. Enforces layer validation (general, style,
+project, task) with fail-closed semantics on invalid input.
+
+## convergence-governance
+
+Trust groups and policy evaluation. Implements fail-closed governance with stop-wins
+supremacy and anti-hive isolation.
+
+## convergence-corpus
+
+Corpus indexing with sha256 integrity, trust group assignment, secret scanning,
+and license gate enforcement.
+
+## convergence-pipeline
+
+Governed processing pipeline. Executes stages in order with stop-wins checks
+between each stage. Fails closed on any stage error.
+
+## convergence-model-bus
+
+Capability-gated model invocation. All model calls require valid tokens.
+Provenance recorded for every invocation.
+
+## convergence-pack
+
+Pack assembly from CPACK layers. Sorts by priority and merges configurations
+for pipeline consumption.

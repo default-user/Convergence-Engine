@@ -1,0 +1,38 @@
+# Convergence Engine
+
+The convergence engine collapses competing high-resolution models into one coherent,
+action-bearing truth without lying or erasing cost.
+
+## Overview
+
+This workspace provides:
+
+- **Corpus management** with provenance tracking and trust-group governance
+- **CPACK-MACRO/1.0** parser and validator for convergence packs
+- **Governed pipeline** with fail-closed semantics and stop-wins supremacy
+- **Model bus** with capability-gated invocation and audit logging
+- **Denotum core** semantic primitives for precise term definitions
+
+## Quick Start
+
+```bash
+# Build the workspace
+cargo build
+
+# Run all tests
+cargo test
+
+# Check formatting
+cargo fmt --check
+
+# Run clippy lints
+cargo clippy
+```
+
+## Principles
+
+- **Fail closed**: absence of explicit permission means DENY
+- **Stop-wins**: user revocation preempts all operations
+- **Anti-hive**: strict namespace isolation
+- **Deterministic**: same inputs, same outputs
+- **No invention**: all claims cite corpus provenance

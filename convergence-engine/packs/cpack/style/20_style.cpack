@@ -1,0 +1,13 @@
+CPACK-MACRO/1.0
+meta:
+  id: CPACK_STYLE_20
+  layer: style
+  priority: 30
+  audience: public
+rules:
+  do:
+    - "Use short paragraphs"
+    - "Prefer lists for module contracts"
+    - "Use MUST/SHOULD/MAY where normative"
+integrity:
+  expiry: "none"
